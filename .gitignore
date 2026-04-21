@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+
+# Python cache / bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local secrets / auth artifacts
+.env
+token.json
+credentials.json
+client_secret_*.json
+
+# Pipeline runtime artifacts (generated each run)
+pipeline_runs/
+pipeline_state.json
+
+# Generated demo outputs
+research.json
+unsure_info.json
+call_speeches.json
+transcript.json
+
+# Historical/generated outputs
+research_*.json
+unsure_info_*.json
+transcript_*.txt
+conversation_*.json
+booking_*.json
+
+# Debug dumps
+debug_*.txt
+debug_*.json
